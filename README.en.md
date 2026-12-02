@@ -36,6 +36,8 @@ See [docs/install.md](docs/install.md) for details and troubleshooting.
 - **Report wrong result** (button at the top right of the player while reading): saves the frame and results as a file in your Downloads folder; nothing is uploaded. Attach it to an [issue](https://github.com/lamb-liver/tft-trait-hover-companion/issues) if you want to report it.
 - **Tier unknown**: augment +/++ tiers share an icon; when the tier can't be determined the tooltip says so and lists every tier.
 
+Use the [recognition issue template](.github/ISSUE_TEMPLATE/recognition.md) to include the extension version, TFT set and patch, player, and context. A screenshot attachment is optional.
+
 ## Known limitations
 
 - Mobile TFT layouts are not supported; mobile browsers cannot install extensions.
