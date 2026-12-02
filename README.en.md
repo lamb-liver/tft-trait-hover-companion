@@ -7,16 +7,16 @@ Forget what a trait or augment does while watching Teamfight Tactics? On Twitch 
 Author: 羊肝 (lamb liver), [lambliver.dev](https://lambliver.dev)
 
 - Since 0.4.0 it is a pure Chrome extension: **no Python or other program to install**.
-- All matching runs inside your browser. Frames are never uploaded and no data is collected.
+- Recognition runs in your browser and frames stay on your device. Version 0.4.9 and later download Set 19 tooltip text. See the privacy policy above for details.
 - Shows only in-game names and descriptions. No recommendations, no opponent tracking.
 
 ## Install
 
-**Chrome Web Store**: [TFT羈絆提示](https://chromewebstore.google.com/detail/dbecljlecmdjkahidjjgidepdjkifeoj). It installs in one click and updates automatically. The store has 0.4.6; 0.4.7 (TFT 18.6 numbers) is in review.
+**Chrome Web Store**: [TFT羈絆提示](https://chromewebstore.google.com/detail/dbecljlecmdjkahidjjgidepdjkifeoj). It installs in one click and updates automatically. See [release channels](docs/release-channels.md) for the version and set available on each channel.
 
-**Early testing (load unpacked, desktop Chrome on Mac/Windows)**:
+**Archived build (load unpacked, desktop Chrome on Mac/Windows)**
 
-1. Download `tft-trait-hover-0.4.7.zip` from [Releases](https://github.com/lamb-liver/tft-trait-hover-companion/releases).
+1. Download the GitHub archive from [release channels](docs/release-channels.md).
 2. Unzip it into a permanent folder (don't delete or move it later).
 3. Open `chrome://extensions`.
 4. Turn on **Developer mode** (top right).
@@ -36,11 +36,13 @@ See [docs/install.md](docs/install.md) for details and troubleshooting.
 - **Report wrong result** (button at the top right of the player while reading): saves the frame and results as a file in your Downloads folder; nothing is uploaded. Attach it to an [issue](https://github.com/lamb-liver/tft-trait-hover-companion/issues) if you want to report it.
 - **Tier unknown**: augment +/++ tiers share an icon; when the tier can't be determined the tooltip says so and lists every tier.
 
+Use the [recognition issue template](.github/ISSUE_TEMPLATE/recognition.md) to include the extension version, TFT set and patch, player, and context. A screenshot attachment is optional.
+
 ## Known limitations
 
 - Mobile TFT layouts are not supported; mobile browsers cannot install extensions.
 - Korean/Japanese stream overlays may hide some traits; the extension prefers showing nothing over guessing.
-- Augment +/++ variants share the same art; the tier is only shown when the picked-augment bar is complete.
+- Set 19 augments with shared icons display the effects for each tier.
 
 ## Local program (optional, legacy)
 
