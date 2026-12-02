@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.9 — Chrome 線上應用程式商店 / Chrome Web Store
+
+- 商店版使用 S19 PBE 資料，支援已選海克斯強化欄，並可下載更新提示文字。下載失敗時使用套件內建文字。詳見 [隱私權政策](docs/privacy.md)。 / The store build uses Set 19 PBE data, reads the picked-augment bar, and can refresh tooltip text. Bundled text is used when the download fails. See the [privacy policy](docs/privacy.md).
+- GitHub 的公開 ZIP 封存目前為 v0.4.7（S18）。 / The public GitHub ZIP archive is v0.4.7 (Set 18).
+
 ## 0.4.7 — 2026-11-04
 - 目錄：依《聯盟戰棋》18.6 官方改動更新提示數字（與私人主 repo 同步）。CommunityDragon 未跟上前，`companion.py` 暫時覆寫。
 

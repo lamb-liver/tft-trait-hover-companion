@@ -7,16 +7,16 @@ Forget what a trait or augment does while watching Teamfight Tactics? On Twitch 
 Author: 羊肝 (lamb liver), [lambliver.dev](https://lambliver.dev)
 
 - Since 0.4.0 it is a pure Chrome extension: **no Python or other program to install**.
-- All matching runs inside your browser. Frames are never uploaded and no data is collected.
+- Recognition runs in your browser and frames stay on your device. Version 0.4.9 and later download Set 19 tooltip text. See the privacy policy above for details.
 - Shows only in-game names and descriptions. No recommendations, no opponent tracking.
 
 ## Install
 
-**Chrome Web Store**: [TFT羈絆提示](https://chromewebstore.google.com/detail/dbecljlecmdjkahidjjgidepdjkifeoj). It installs in one click and updates automatically. The store has 0.4.6; 0.4.7 (TFT 18.6 numbers) is in review.
+**Chrome Web Store**: [TFT羈絆提示](https://chromewebstore.google.com/detail/dbecljlecmdjkahidjjgidepdjkifeoj). It installs in one click and updates automatically. Store version 0.4.9 uses Set 19 PBE data.
 
-**Early testing (load unpacked, desktop Chrome on Mac/Windows)**:
+**Archived build (load unpacked, desktop Chrome on Mac/Windows)**
 
-1. Download `tft-trait-hover-0.4.7.zip` from [Releases](https://github.com/lamb-liver/tft-trait-hover-companion/releases).
+1. Download `tft-trait-hover-0.4.7.zip` from [GitHub Release v0.4.7](https://github.com/lamb-liver/tft-trait-hover-companion/releases/tag/v0.4.7). This archived build uses Set 18 data.
 2. Unzip it into a permanent folder (don't delete or move it later).
 3. Open `chrome://extensions`.
 4. Turn on **Developer mode** (top right).
@@ -40,7 +40,7 @@ See [docs/install.md](docs/install.md) for details and troubleshooting.
 
 - Mobile TFT layouts are not supported; mobile browsers cannot install extensions.
 - Korean/Japanese stream overlays may hide some traits; the extension prefers showing nothing over guessing.
-- Augment +/++ variants share the same art; the tier is only shown when the picked-augment bar is complete.
+- Set 19 augments with shared icons display the effects for each tier.
 
 ## Local program (optional, legacy)
 

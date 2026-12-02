@@ -7,16 +7,16 @@
 作者：羊肝（[lambliver.dev](https://lambliver.dev)）
 
 - 0.4.0 起只要安裝 Chrome 擴充功能，**不用另外安裝 Python 或其他程式**。
-- 辨識全部在你的瀏覽器裡執行，畫面不會上傳，也不收集任何資料。
+- 辨識在瀏覽器內執行，畫面留在本機。0.4.9 起會下載 S19 的提示文字，細節見上方隱私權政策。
 - 只顯示遊戲內的名稱與敘述，不做推薦、不追蹤對手。
 
 ## 安裝
 
-**Chrome 線上應用程式商店**：[TFT羈絆提示](https://chromewebstore.google.com/detail/dbecljlecmdjkahidjjgidepdjkifeoj)，一鍵安裝並自動更新。目前商店上是 0.4.6，0.4.7（TFT 18.6 數值）已送審。
+**Chrome 線上應用程式商店**：[TFT羈絆提示](https://chromewebstore.google.com/detail/dbecljlecmdjkahidjjgidepdjkifeoj)，安裝後由 Chrome 自動更新。商店版 0.4.9 使用 S19 PBE 資料。
 
-**搶先測試（手動載入，Mac／Windows 桌面版 Chrome）**：
+**手動安裝封存版（Mac／Windows 桌面版 Chrome）**
 
-1. 到 [Releases](https://github.com/lamb-liver/tft-trait-hover-companion/releases) 下載 `tft-trait-hover-0.4.7.zip`。
+1. 從 [GitHub Release v0.4.7](https://github.com/lamb-liver/tft-trait-hover-companion/releases/tag/v0.4.7) 下載 `tft-trait-hover-0.4.7.zip`。這份封存版使用 S18 資料。
 2. 解壓縮到一個固定的資料夾（之後不要刪除或搬移）。
 3. Chrome 網址列輸入 `chrome://extensions`。
 4. 開啟右上角「開發人員模式」。
@@ -40,7 +40,7 @@
 
 - 不支援手機版聯盟戰棋的畫面；手機瀏覽器也無法安裝。
 - 實況畫面上的韓文、日文等疊加圖層可能讓部分羈絆無法辨識，這時寧可不顯示。
-- 海克斯強化的 +／++ 版本圖示相同，只有在已選海克斯強化欄完整時才判斷是哪一版，否則標示「階段無法判斷」。
+- S19 的同圖示多階海克斯會列出各階段效果。
 
 ## 本機程式（選用，舊版方式）
 

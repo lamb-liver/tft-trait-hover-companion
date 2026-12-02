@@ -5,10 +5,10 @@
 ### 方法一：Chrome 線上應用程式商店
 打開 [TFT羈絆提示](https://chromewebstore.google.com/detail/dbecljlecmdjkahidjjgidepdjkifeoj)，點「加到 Chrome」即可，之後自動更新。
 
-### 方法二：手動載入（搶先測試）
+### 方法二：手動載入封存版
 適用 Mac 與 Windows 的桌面版 Chrome（Edge、Brave 等 Chromium 瀏覽器通常也可以）。
 
-1. 從 [Releases](https://github.com/lamb-liver/tft-trait-hover-companion/releases) 下載 `tft-trait-hover-0.4.7.zip`。
+1. 從 [GitHub Release v0.4.7](https://github.com/lamb-liver/tft-trait-hover-companion/releases/tag/v0.4.7) 下載 `tft-trait-hover-0.4.7.zip`（S18）。使用 S19 時請安裝商店版。
 2. 解壓縮：
    - **Mac**：在 Finder 雙擊 zip，把產生的資料夾移到固定位置，例如「文件」。
    - **Windows**：在檔案總管對 zip 按右鍵 →「全部解壓縮」，選固定位置，例如「文件」。
@@ -21,7 +21,7 @@
 - 資料夾之後不要刪除或搬移，否則擴充功能會失效。
 - 手動載入不會自動更新。有新版時下載新的 zip、覆蓋同一個資料夾，再到 `chrome://extensions` 按擴充功能卡片上的重新載入。
 - Chrome 啟動時可能提示「停用開發人員模式擴充功能」，按保留即可。
-- 商店版上架後，建議移除手動載入的版本，改裝商店版。
+- 改用商店版時，先移除手動載入的版本。
 
 ### 疑難排解
 - 角標「!」：拿不到分頁畫面。回到直播分頁再點一次工具列圖示。
@@ -46,7 +46,7 @@ Open [TFT羈絆提示](https://chromewebstore.google.com/detail/dbecljlecmdjkahi
 ### Option 2: Load unpacked (early testing)
 Desktop Chrome on Mac or Windows (other Chromium browsers usually work too).
 
-1. Download `tft-trait-hover-0.4.7.zip` from [Releases](https://github.com/lamb-liver/tft-trait-hover-companion/releases).
+1. Download the Set 18 archive `tft-trait-hover-0.4.7.zip` from [GitHub Release v0.4.7](https://github.com/lamb-liver/tft-trait-hover-companion/releases/tag/v0.4.7). Use the store build for Set 19.
 2. Unzip: **Mac** – double-click in Finder; **Windows** – right-click → Extract All. Keep the folder somewhere permanent.
 3. Open `chrome://extensions`.
 4. Turn on **Developer mode**.
