@@ -12,11 +12,11 @@
 
 ## 安裝
 
-**Chrome 線上應用程式商店**：[TFT羈絆提示](https://chromewebstore.google.com/detail/dbecljlecmdjkahidjjgidepdjkifeoj)，安裝後由 Chrome 自動更新。商店版 0.4.9 使用 S19 PBE 資料。
+**Chrome 線上應用程式商店**：[TFT羈絆提示](https://chromewebstore.google.com/detail/dbecljlecmdjkahidjjgidepdjkifeoj)，安裝後由 Chrome 自動更新。各渠道目前的版本與賽季見 [發布渠道](docs/release-channels.md)。
 
 **手動安裝封存版（Mac／Windows 桌面版 Chrome）**
 
-1. 從 [GitHub Release v0.4.7](https://github.com/lamb-liver/tft-trait-hover-companion/releases/tag/v0.4.7) 下載 `tft-trait-hover-0.4.7.zip`。這份封存版使用 S18 資料。
+1. 從 [發布渠道](docs/release-channels.md) 下載 GitHub ZIP。
 2. 解壓縮到一個固定的資料夾（之後不要刪除或搬移）。
 3. Chrome 網址列輸入 `chrome://extensions`。
 4. 開啟右上角「開發人員模式」。

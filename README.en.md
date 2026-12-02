@@ -12,11 +12,11 @@ Author: 羊肝 (lamb liver), [lambliver.dev](https://lambliver.dev)
 
 ## Install
 
-**Chrome Web Store**: [TFT羈絆提示](https://chromewebstore.google.com/detail/dbecljlecmdjkahidjjgidepdjkifeoj). It installs in one click and updates automatically. Store version 0.4.9 uses Set 19 PBE data.
+**Chrome Web Store**: [TFT羈絆提示](https://chromewebstore.google.com/detail/dbecljlecmdjkahidjjgidepdjkifeoj). It installs in one click and updates automatically. See [release channels](docs/release-channels.md) for the version and set available on each channel.
 
 **Archived build (load unpacked, desktop Chrome on Mac/Windows)**
 
-1. Download `tft-trait-hover-0.4.7.zip` from [GitHub Release v0.4.7](https://github.com/lamb-liver/tft-trait-hover-companion/releases/tag/v0.4.7). This archived build uses Set 18 data.
+1. Download the GitHub archive from [release channels](docs/release-channels.md).
 2. Unzip it into a permanent folder (don't delete or move it later).
 3. Open `chrome://extensions`.
 4. Turn on **Developer mode** (top right).
